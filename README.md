@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Hasti 👋
 
-<!--
-**Hastikhyri/Hastikhyri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering Student
 
-Here are some ideas to get you started:
+Skills:
+- Python
+- Data Science
+- Data Analytics
+- Machine Learning
+- SQL
+- Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working on:
+- Startup Analytics
+- Data Science Projects
+- AI Applications
